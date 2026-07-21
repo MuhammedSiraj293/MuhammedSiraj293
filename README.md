@@ -1,6 +1,6 @@
 # Hi 👋, I'm Muhammed Siraj
 
-🚀 Web Developer | Digital Marketer | Tech Enthusiast  
+🚀 Web Developer | Digital Marketer   
 📍 Based in UAE  
 
 ---
